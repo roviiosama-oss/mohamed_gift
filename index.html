@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Mohamed Gomaa 💗</title>
+<style>
+:root{--night:#10091d;--purple:#321344;--pink:#ffb7d5;--gold:#ffe7a6;--cream:#fff3d8}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;background:radial-gradient(ellipse at 50% 15%,#49205d 0%,#21102f 42%,#090611 100%);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff4d6;opacity:.75;animation:twinkle 2.8s infinite ease-in-out alternate}
+@keyframes twinkle{from{opacity:.18;transform:scale(.7)}to{opacity:1;transform:scale(1.5)}}
+main{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px}
+.panel{width:min(680px,100%);text-align:center;padding:30px 22px;border:1px solid #d9a9dc55;border-radius:24px;background:#180d27c9;box-shadow:0 18px 70px #0008;backdrop-filter:blur(7px)}
+h1{font-weight:normal;color:var(--pink);font-size:clamp(30px,7vw,48px);margin:8px 0 12px}
+.subtitle{color:#f6d9ee;letter-spacing:2px;font-size:13px}
+input{width:min(290px,100%);padding:13px 16px;border-radius:30px;border:1px solid #e9b6dc;background:#fff7f5;color:#321344;text-align:center;font-size:18px;outline:none;margin:18px 0 10px}
+button{border:0;border-radius:30px;padding:12px 27px;background:linear-gradient(135deg,#ffd9a2,#f5a8d0);color:#321344;font-size:16px;cursor:pointer;box-shadow:0 6px 20px #0004}
+button:hover{transform:translateY(-1px)}
+#error{min-height:22px;color:#ffc2d9;font-size:14px}
+.hidden{display:none!important}
+.content{max-width:850px;width:100%;text-align:center}
+.topline{font-size:13px;letter-spacing:3px;color:#f3c6e5;margin-bottom:10px}
+.name{font-size:clamp(34px,8vw,58px);color:var(--gold);margin:4px 0 18px;text-shadow:0 0 24px #ffb7d577}
+.scene{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;margin:20px auto;max-width:720px}
+.card{background:linear-gradient(145deg,#fff4dc,#f7d9bd);color:#55334c;border-radius:8px;padding:22px 18px;box-shadow:0 10px 30px #0006;transform:rotate(-1deg);min-height:230px;display:flex;flex-direction:column;justify-content:center}
+.card h2{font-weight:normal;font-size:22px;margin:0 0 14px;color:#8b3d69}
+.card p{font-family:Arial,sans-serif;font-size:17px;line-height:1.9;margin:0;white-space:pre-line}
+.treebox{padding:18px;background:#251132aa;border:1px solid #f8c8e455;border-radius:18px}
+.tree{font-size:clamp(90px,19vw,150px);line-height:1.15;filter:drop-shadow(0 0 16px #ffb6d866);animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+.gift{font-size:45px;margin-top:-2px}
+.hint{color:#f6d7e9;font-size:14px;margin:12px 0}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.note{display:none;margin:16px auto 0;padding:18px;max-width:600px;border:1px dashed #ffc9df;border-radius:14px;color:#ffe6f2;line-height:1.9;background:#ffffff0b;font-family:Arial,sans-serif}
+.note.show{display:block;animation:appear .45s ease}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.footer{color:#d9b7d5;font-size:12px;margin-top:24px}
+@media(max-width:600px){.scene{grid-template-columns:1fr}.card{min-height:190px}.panel{padding:25px 16px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main>
+<section class="panel" id="lock">
+  <div class="subtitle">A LITTLE NEW YEAR SURPRISE ✨</div>
+  <h1>For my favorite person</h1>
+  <p style="color:#f7dcec">Mohamed Gomaa 💗</p>
+  <p style="color:#e8cce5">Enter the secret password to open your gift</p>
+  <input id="password" type="password" inputmode="numeric" placeholder="Password" autocomplete="off">
+  <br><button id="unlock">Open my gift 💌</button>
+  <div id="error"></div>
+</section>
+
+<section class="content hidden" id="giftPage">
+  <div class="topline">HAPPY NEW YEAR · 2027</div>
+  <div class="name">Mohamed Gomaa</div>
+  <p style="color:#f8d9ec;font-size:18px">A little something, made just for you 💗</p>
+  <div class="scene">
+    <div class="card">
+      <h2>My fav person 💌</h2>
+      <p>To Mohamed,
+A new year, and still my favorite person.</p>
+      <div style="font-size:24px;margin-top:12px">💗 ✨ 💗</div>
+    </div>
+    <div class="treebox">
+      <div class="tree">🎄</div>
+      <div class="gift">🎁</div>
+      <div class="hint">Your little surprise is waiting...</div>
+    </div>
+  </div>
+  <div class="actions">
+    <button id="letterBtn">اقرأ رسالتي 💗</button>
+    <button id="wishBtn">افتح أمنية السنة الجديدة ✨</button>
+  </div>
+  <div class="note" id="letter">
+أنا مش عارفه ابدأ الكلام منين بس انت اغلي حد عندي وعمري ما حبيت ولا هحب حد قدك وبتمني تفضل معايا و جنبي طول العمر وجودك معايا السنه دي هو الي حلاها ويارب تحلي سنين الجايه كلها بحبك اوي اوي يحمودي ربنا يخليك ليا يارب ي ابو فيري💗💗💗💗💗🌏
+  </div>
+  <div class="note" id="wish">
+أتمنى السنة الجديدة تكون مليانة فرحة وراحة ونجاح ليك، ونفضل دايمًا جنب بعض ونصنع ذكريات حلوة سوا. كل سنة وإنت أغلى الناس على قلبي يا حمودي 💗
+  </div>
+  <div class="footer">Made with love, just for you · 💗</div>
+</section>
+</main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*3)+'s';s.style.opacity=(.25+Math.random()*.7);stars.appendChild(s)}
+const pass='16102025';
+function openGift(){if(document.getElementById('password').value===pass){document.getElementById('lock').classList.add('hidden');document.getElementById('giftPage').classList.remove('hidden')}else{document.getElementById('error').textContent='الباسورد مش صحيح، جربي تاني 💗'}}
+document.getElementById('unlock').addEventListener('click',openGift);
+document.getElementById('password').addEventListener('keydown',e=>{if(e.key==='Enter')openGift()});
+document.getElementById('letterBtn').addEventListener('click',()=>document.getElementById('letter').classList.toggle('show'));
+document.getElementById('wishBtn').addEventListener('click',()=>document.getElementById('wish').classList.toggle('show'));
+</script>
+</body>
+</html>
